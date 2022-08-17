@@ -6,7 +6,7 @@ Within this repository is an AirBnb Full-Stack clone made with React-Redux-Rails
 
 [AirBnb Live Site]() (placeholder)
 
-* MVP List
+* [MVP List](https://github.com/keginzburg/W12D2_JIA_PREV/wiki/MVP-List)
 * Database Schema
 * Sample State
 * Backend Routes
